@@ -1,55 +1,56 @@
-# Zeynep Hüma Dilipak - Kişisel Web Sitesi
+# Zeynep Hüma Dilipak - Personal Website
 
-Bu proje, LinkedIn profiline eklenebilecek modern ve profesyonel bir kişisel web sitesi içerir. Site, kullanıcının kişisel bilgilerini, eğitim geçmişini, ilgi alanlarını ve projelerini sergiler. Ayrıca, sağ alt köşede bir chatbot bulunur.
+This project includes a modern and professional personal website that can be added to a LinkedIn profile. The site displays the user's personal information, education history, interests, and projects. It also features a chatbot in the bottom right corner.
 
-## Özellikler
+## Features
 
-- Modern, sade ve mobil uyumlu tasarım
-- Ana sayfada kişisel bilgiler, kısa biyografi ve LinkedIn bağlantısı
-- İlgi alanları ve projeler bölümleri
-- Sağ alt köşede OpenAI API ile çalışan bir chatbot
+- Modern, simple, and mobile-friendly design
+- Personal information, short biography, and LinkedIn link on the homepage
+- Interests and projects sections
+- A chatbot powered by the OpenAI API in the bottom right corner
 
-## Kurulum
+## Installation
 
-1. Dosyaları bilgisayarınıza indirin
-2. `index.html` dosyasını bir web tarayıcısında açın
+1. Copy the files
 
-## Chatbot Kurulumu
+2. Open the `index.html` file in a web browser
 
-Chatbot'un tam işlevselliği için bir OpenAI API anahtarı gereklidir. API anahtarı olmadan, chatbot basit yanıtlar verecektir.
+## Chatbot Installation
 
-### API Anahtarı Ekleme
+An OpenAI API key is required for the chatbot to fully function. Without the API key, the chatbot will provide simple responses.
 
-1. [OpenAI](https://platform.openai.com/account/api-keys) adresinden bir API anahtarı edinin
-2. Web sitesini açın ve tarayıcı konsolunu açın (F12 veya Sağ Tık > İncele)
-3. Konsola şu komutu yazın: `OPENAI_API_KEY = "sizin-api-anahtarınız"`
+### Adding an API Key
 
-## Özelleştirme
+1. Specify an API key from [OpenAI](https://platform.openai.com/account/api-keys)
+2. Open the web system and open the browser console (F12 or Right-Click > Inspect)
+3. Type the following command into the console: `OPENAI_API_KEY = "your-api-key"`
 
-### Kişisel Bilgileri Değiştirme
+## Customization
 
-1. `index.html` dosyasını bir metin editöründe açın
-2. İsim, biyografi, LinkedIn bağlantısı gibi bilgileri kendi bilgilerinizle değiştirin
+### Changing Personal Information
 
-### Chatbot Bilgilerini Değiştirme
+1. Open `index.html` in a text editor
+2. Fill in information such as name, biography, and LinkedIn connection with your own information
 
-1. `script.js` dosyasını bir metin editöründe açın
-2. `botInfo` nesnesindeki bilgileri kendi bilgilerinizle güncelleyin
-3. OpenAI API isteğindeki sistem mesajını da güncelleyin
+### Changing Chatbot Information
 
-### Tasarımı Değiştirme
+1. Open `script.js` in a text editor
+2. Update the information in the `botInfo` object with your own information
+3. Also update the system message in the OpenAI API preferences
 
-1. `styles.css` dosyasını bir metin editöründe açın
-2. Renk şemaları, yazı tipleri ve diğer stil özelliklerini değiştirin
+### Changing the Design
 
-## Teknolojiler
+1. Open `styles.css` in a text editor
+2. Color schemes, fonts, and other style properties are provided
+
+## Technologies
 
 - HTML5
 - CSS3
 - JavaScript
-- Font Awesome (simgeler için)
-- OpenAI API (chatbot için)
+- Font Awesome (for icons)
+- OpenAI API (for chatbot)
 
-## Lisans
+##License
 
-Bu proje MIT lisansı altında lisanslanmıştır.
+This project is licensed under the MIT license.
